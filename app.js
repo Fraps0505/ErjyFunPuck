@@ -20,7 +20,6 @@ const adultConfirmationInput =
   document.getElementById("adultConfirmation");
 const agreeCheckboxInput =
   document.getElementById("agreeCheckbox");
-const sendCopyInput = document.getElementById("sendCopy");
 
 document.getElementById("waiverVersionText").textContent =
   CONFIG.waiverVersion;
@@ -144,7 +143,6 @@ function buildPayload() {
     signedByName,
     adultConfirmed: adultConfirmationInput.checked,
     accepted: agreeCheckboxInput.checked,
-    sendCopy: sendCopyInput.checked,
     submittedUtc: new Date().toISOString(),
     sourceUrl: window.location.href,
     userAgent: navigator.userAgent
