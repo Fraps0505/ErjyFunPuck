@@ -1,8 +1,7 @@
 "use strict";
 
 const CONFIG = Object.freeze({
-  // Replace with the HTTP POST URL from the Power Automate trigger.
-  flowUrl: "PASTE_POWER_AUTOMATE_HTTP_POST_URL_HERE",
+  flowUrl: "https://66132f55980fefc2831853d49749b3.f1.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/29/workflows/f7ab662dbe7645ed88a728b9c2f5b354/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=tz5xx6-ZrqFRmJquVqiXSeGzDamkFPg6KgzYwfGvMSE",
   waiverVersion: "2024-08-27",
   requestTimeoutMs: 20000
 });
