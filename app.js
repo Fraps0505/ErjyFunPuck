@@ -105,7 +105,8 @@ function buildPayload() {
     accepted: document.getElementById("agreeCheckbox").checked,
     submittedUtc: new Date().toISOString(),
     sourceUrl: window.location.href,
-    userAgent: navigator.userAgent
+    userAgent: navigator.userAgent,
+    sendCopy: document.getElementById("sendCopy").checked
   };
 }
 
