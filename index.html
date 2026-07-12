@@ -15,9 +15,17 @@
         <div>
           <p class="eyebrow">Erjy Fun Cup</p>
           <h1 id="pageTitle">Tournament Waiver</h1>
-          <p class="version">Waiver version: <span id="waiverVersionText">2026-07-12</span></p>
+          <p class="version">
+            Waiver version:
+            <span id="waiverVersionText">2024-08-27</span>
+          </p>
         </div>
-        <img class="logo" src="logo.jpeg" alt="Erjy Fun Cup logo">
+
+        <img
+          class="logo"
+          src="logo.jpeg"
+          alt="Erjy Fun Cup logo"
+        >
       </header>
 
       <div class="notice" role="note">
@@ -25,61 +33,185 @@
       </div>
 
       <article class="waiver-text" aria-label="Waiver terms">
-        <p>I, (the person participating) the undersigned (“THE PLAYER”) assumes all risk of personal injury which may result from participation in all activities of Erjy Fun Puck, Erjy Fun Puck Hockey Tournament or related activities.</p>
+        <p>
+          I, (the person participating) the undersigned (“THE PLAYER”)
+          assumes all risk of personal injury which may result from
+          participation in all activities of Erjy Fun Puck, Erjy Fun
+          Puck Hockey Tournament or related activities.
+        </p>
 
-        <p>THE PLAYER hereby releases, indemnifies and holds harmless, Erjan Remzi, and all staff, officials, employees and/or volunteers of Erjy Fun Puck Hockey and the owner or proprietor and employees of any ice facility used by Erjy Fun Puck, from any and all liability, claims, or actions for any injury which THE PLAYER may sustain while participating in any Erjy Fun Puck activity.</p>
+        <p>
+          THE PLAYER hereby releases, indemnifies and holds harmless,
+          Erjan Remzi, and all staff, officials, employees and/or
+          volunteers of Erjy Fun Puck Hockey and the owner or proprietor
+          and employees of any ice facility used by Erjy Fun Puck, from
+          any and all liability, claims, or actions for any injury which
+          THE PLAYER may sustain while participating in any Erjy Fun Puck
+          activity.
+        </p>
 
-        <p>THE PLAYER understands and agrees that the sport of ice hockey has physical dangers which may result in serious injury or death. THE PLAYER is advised to carry medical insurance. THE PLAYER certifies that he/she has no known medical condition, physical or mental including previous concussions which would prohibit him/her from playing the sport of ice hockey. Should THE PLAYER have sustained any previous injuries the participant confirms, they have been assessed by a medical professional/doctor and have been approved to participate in the sport of ice hockey.</p>
+        <p>
+          THE PLAYER understands and agrees that the sport of ice hockey
+          has physical dangers which may result in serious injury or
+          death. THE PLAYER is advised to carry medical insurance. THE
+          PLAYER certifies that he/she has no known medical condition,
+          physical or mental including previous concussions which would
+          prohibit him/her from playing the sport of ice hockey. Should
+          THE PLAYER have sustained any previous injuries the participant
+          confirms, they have been assessed by a medical
+          professional/doctor and have been approved to participate in
+          the sport of ice hockey.
+        </p>
 
-        <p>I agree to allow Erjy Fun Puck Hockey and its related companies to use the participants names and or pictures for advertising purposes.</p>
+        <p>
+          I agree to allow Erjy Fun Puck Hockey and its related companies
+          to use the participants names and or pictures for advertising
+          purposes.
+        </p>
 
-        <p>Players participating in Erjy Fun Puck Hockey must be wearing full hockey equipment. This includes a CSA-approved hockey helmet.</p>
+        <p>
+          Players participating in Erjy Fun Puck Hockey must be wearing
+          full hockey equipment. This includes a CSA-approved hockey
+          helmet.
+        </p>
 
-        <p>Please refer to the <a href="https://www.hockeycanada.ca/en-ca/hockey-programs/safety/equipment/fitting" target="_blank" rel="noopener noreferrer">Hockey Canada website</a> for a complete list of hockey equipment. Players will be removed from the ice should they not have the proper equipment.</p>
+        <p>
+          Please refer to the
+          <a
+            href="https://www.hockeycanada.ca/en-ca/hockey-programs/safety/equipment/fitting"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hockey Canada website
+          </a>
+          for a complete list of hockey equipment. Players will be
+          removed from the ice should they not have the proper equipment.
+        </p>
       </article>
 
       <section class="acknowledgement" aria-labelledby="ackTitle">
         <h2 id="ackTitle">Acknowledgement</h2>
-        <p class="section-help">Typing your full name and submitting this form records your electronic acknowledgement of the waiver.</p>
+
+        <p class="section-help">
+          Typing your full name and submitting this form records your
+          electronic acknowledgement of the waiver.
+        </p>
 
         <form id="waiverForm" novalidate>
           <div class="form-grid">
             <div class="field field-wide">
               <label for="playerName">Player full legal name</label>
-              <input id="playerName" name="playerName" type="text" autocomplete="name" maxlength="150" required>
-              <span class="field-error" id="playerNameError"></span>
+              <input
+                id="playerName"
+                name="playerName"
+                type="text"
+                autocomplete="name"
+                maxlength="150"
+                required
+              >
+              <span
+                class="field-error"
+                id="playerNameError"
+              ></span>
             </div>
 
             <div class="field">
               <label for="playerEmail">Player email</label>
-              <input id="playerEmail" name="playerEmail" type="email" autocomplete="email" maxlength="254" required>
-              <span class="field-error" id="playerEmailError"></span>
+              <input
+                id="playerEmail"
+                name="playerEmail"
+                type="email"
+                autocomplete="email"
+                maxlength="254"
+                required
+              >
+              <span
+                class="field-error"
+                id="playerEmailError"
+              ></span>
             </div>
 
             <div class="field field-wide">
               <label for="typedSignature">Electronic signature</label>
-              <input id="typedSignature" name="typedSignature" type="text" maxlength="150" placeholder="Type the signing person's full legal name" required>
-              <span class="field-hint">This must match the player name. </span>
-              <span class="field-error" id="typedSignatureError"></span>
+              <input
+                id="typedSignature"
+                name="typedSignature"
+                type="text"
+                autocomplete="off"
+                maxlength="150"
+                placeholder="Type the player's full legal name exactly"
+                required
+              >
+              <span class="field-hint">
+                This must exactly match the player full legal name
+                entered above.
+              </span>
+              <span
+                class="field-error"
+                id="typedSignatureError"
+              ></span>
             </div>
           </div>
-<label class="checkbox-option">
-    <input type="checkbox" id="adultConfirmation" required>
-    <span>I confirm that I am at least 18 years of age and am signing this waiver on my own behalf.</span>
-</label>
-          <label class="checkbox-row" for="agreeCheckbox">
-            <input id="agreeCheckbox" name="agreeCheckbox" type="checkbox" required>
-            <span>I confirm that I have read and agree to the complete waiver above, and I intend my typed name to serve as my electronic signature.</span>
-          </label>
-          <span class="field-error checkbox-error" id="agreeCheckboxError"></span>
 
-          <div id="statusMessage" class="status hidden" role="status" aria-live="polite"></div>
-          <label class="send-copy-option">
-  <input type="checkbox" id="sendCopy">
-  <span>Send me a copy of this waiver</span>
-</label>
+          <div class="checkbox-group">
+            <label class="checkbox-row" for="adultConfirmation">
+              <input
+                id="adultConfirmation"
+                name="adultConfirmation"
+                type="checkbox"
+                required
+              >
+              <span>
+                I confirm that I am at least 18 years of age and am
+                signing this waiver on my own behalf.
+              </span>
+            </label>
+
+            <span
+              class="field-error checkbox-error"
+              id="adultConfirmationError"
+            ></span>
+
+            <label class="checkbox-row" for="agreeCheckbox">
+              <input
+                id="agreeCheckbox"
+                name="agreeCheckbox"
+                type="checkbox"
+                required
+              >
+              <span>
+                I confirm that I have read and agree to the complete
+                waiver above, and I intend my typed name to serve as my
+                electronic signature.
+              </span>
+            </label>
+
+            <span
+              class="field-error checkbox-error"
+              id="agreeCheckboxError"
+            ></span>
+
+            <label class="checkbox-row" for="sendCopy">
+              <input
+                id="sendCopy"
+                name="sendCopy"
+                type="checkbox"
+              >
+              <span>Send me a copy of this waiver.</span>
+            </label>
+          </div>
+
+          <div
+            id="statusMessage"
+            class="status hidden"
+            role="status"
+            aria-live="polite"
+          ></div>
+
           <div class="actions">
-            <button id="submitButton" type="submit">Acknowledge waiver</button>
+            <button id="submitButton" type="submit">
+              Acknowledge waiver
+            </button>
           </div>
         </form>
       </section>
