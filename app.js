@@ -4,8 +4,13 @@ const CONFIG = Object.freeze({
   flowUrl:
     "https://66132f55980fefc2831853d49749b3.f1.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/29/workflows/f7ab662dbe7645ed88a728b9c2f5b354/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=tz5xx6-ZrqFRmJquVqiXSeGzDamkFPg6KgzYwfGvMSE",
 
-  waiverVersion: "2026-07-12",
-  waiverTitle: "Erjy Fun Cup Tournament Waiver",
+  // A page can set its own waiver with data-waiver-version and
+  // data-waiver-title on <body>. The defaults are the tournament waiver.
+  waiverVersion:
+    document.body.dataset.waiverVersion || "2026-07-12",
+  waiverTitle:
+    document.body.dataset.waiverTitle ||
+    "Erjy Fun Cup Tournament Waiver",
   requestTimeoutMs: 20000
 });
 
